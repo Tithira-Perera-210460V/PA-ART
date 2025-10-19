@@ -1,0 +1,13 @@
+# Ignore virtual environment folders
+venv/
+.venv/
+env/
+ENV/
+
+# Ignore datasets folder
+dataset/
+src/dump/
+
+# (Optional) Ignore Python cache files
+__pycache__/
+*.pyc
